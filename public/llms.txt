@@ -36,6 +36,7 @@ Este site é otimizado tanto para leitura humana — incluindo acessibilidade pa
 ## Outras seções
 
 - [Serviços](https://rebecanonato89.dev/#/servicos): desenvolvimento de sites, sistemas e automações.
+- [Cibersegurança](https://rebecanonato89.dev/#/ciberseguranca): trilha de estudos 2027 em AppSec, Cloud Security e AI Security. Conteúdo de estudo, não é serviço.
 - [Arcade](https://rebecanonato89.dev/#/arcade): experimentos e jogos implementados no navegador.
 - [Recursos](https://rebecanonato89.dev/#/recursos): curadoria de recursos gratuitos para desenvolvedores.
 

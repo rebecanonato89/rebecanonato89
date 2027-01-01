@@ -27,7 +27,7 @@
             :aria-label="copy.a11y.contrast"
             @click="toggleHighContrast"
           >
-            {{ copy.a11y.contrast }}
+            <span class="a11y-long">{{ copy.a11y.contrast }}</span><span class="a11y-short">{{ copy.a11y.contrastShort }}</span>
           </button>
           <button
             type="button"
@@ -37,7 +37,7 @@
             :aria-label="copy.a11y.motion"
             @click="toggleReduceMotion"
           >
-            {{ copy.a11y.motion }}
+            <span class="a11y-long">{{ copy.a11y.motion }}</span><span class="a11y-short">{{ copy.a11y.motionShort }}</span>
           </button>
         </div>
       </div>
@@ -92,6 +92,7 @@
             <p class="footer-heading">{{ copy.footer.explore }}</p>
             <ul class="footer-links">
               <li><router-link to="/servicos">{{ copy.nav.services }}</router-link></li>
+              <li><router-link to="/ciberseguranca">{{ copy.nav.cyber }}</router-link></li>
               <li><router-link to="/arcade">{{ copy.nav.arcade }}</router-link></li>
               <li><router-link to="/recursos">{{ copy.nav.resources }}</router-link></li>
             </ul>
@@ -109,7 +110,8 @@
           </div>
         </div>
         <p class="footer-note">
-          {{ copy.footer.note }}
+          {{ copy.footer.note }}<br>
+          {{ copy.footer.updated }} <time :datetime="lastUpdated">{{ lastUpdatedLabel }}</time>
         </p>
       </footer>
     </template>
@@ -132,6 +134,7 @@ const RESUME_NAV = [
 const ROUTE_TITLES = {
   '/': 'Rebeca Nonato — Software Engineer | Backend & Distributed Systems',
   '/servicos': 'Serviços | Rebeca Nonato',
+  '/ciberseguranca': 'Cibersegurança | Rebeca Nonato',
   '/arcade': 'Arcade | Rebeca Nonato',
   '/recursos': 'Recursos | Rebeca Nonato',
   '/go': 'Go | Arcade | Rebeca Nonato',
@@ -144,6 +147,7 @@ export default {
   data() {
     return {
       resumeNav: RESUME_NAV,
+      lastUpdated: __LAST_UPDATED__,
       localeOptions: LOCALE_OPTIONS,
       LOCALES,
       locale: getLocale(this.$route.params.locale || (typeof window !== 'undefined' ? localStorage.getItem('rn-locale') : null) || DEFAULT_LOCALE),
@@ -161,6 +165,9 @@ export default {
   computed: {
     copy() { return LOCALES[this.locale]; },
     resumeNavLocalized() { return this.resumeNav.map(item => ({ ...item, label: this.copy.nav[item.key] })); },
+    lastUpdatedLabel() {
+      return new Date(`${this.lastUpdated}T12:00:00Z`).toLocaleDateString(this.locale, { dateStyle: 'long', timeZone: 'UTC' });
+    },
     isGameRoute() {
       return GAME_ROUTES.includes(this.$route.path);
     },
@@ -533,6 +540,13 @@ html { scroll-behavior: smooth; }
   cursor: pointer;
   opacity: 0.85;
 }
+.a11y-short { display: none; }
+@media (max-width: 700px) {
+  .a11y-bar-inner { flex-wrap: nowrap; padding-block: 0.2rem; font-size: 0.7rem; }
+  .a11y-bar-label, .a11y-long { display: none; }
+  .a11y-short { display: inline; }
+  .a11y-btn { padding: 0.15rem 0.55rem; }
+}
 .a11y-btn:hover { opacity: 1; }
 .a11y-btn--active { background: var(--accent-core); border-color: var(--accent-core); color: #101216; opacity: 1; font-weight: 600; }
 
@@ -867,6 +881,31 @@ html.force-reduced-motion .dots circle { animation: none !important; }
   main { max-width: 100%; padding: 0; }
   a { color: #000; text-decoration: underline; }
   .hud-card { box-shadow: none; border: 1px solid #999; break-inside: avoid; }
-  section { break-inside: avoid-page; }
+
+  /* Papel é sempre claro, mesmo com o tema escuro ou alto contraste ativos. */
+  :root, :root[data-theme] {
+    --bg-base: #fff !important; --bg-surface: #fff !important; --bg-surface-raised: #fff !important; --bg-alternate: #fff !important;
+    --text-main: #101828 !important; --text-muted: #344054 !important; --text-subtle: #475467 !important;
+    --accent-core: #3157d5 !important; --accent-cyan: #087e8b !important; --accent-soft: #98a2b3 !important;
+    --accent-dim: #eef2fb !important; --accent-border: #d7deea !important; --code-bg: #fff !important; --mono-logo-filter: none !important;
+    color-scheme: light !important;
+  }
+  html { font-size: 10.5px !important; background: #fff; }
+  body { font-size: 1.15rem; line-height: 1.5; }
+  .back-to-top, .cyber-call, .machine, .mini-flow, .project-index { display: none !important; }
+  .section-reveal { opacity: 1 !important; transform: none !important; }
+  main > .section, main > .hero, main > .contact { width: 100% !important; padding: 1.4rem 0 !important; margin: 0 !important; box-shadow: none !important; clip-path: none !important; }
+  main .section-heading { margin-bottom: 1.2rem; }
+  main .project-card { display: block !important; padding: 1.2rem !important; }
+  main .project-card h3 { margin: .4rem 0 .6rem; font-size: 1.4rem; }
+  main h1, main .section-heading h2, main .contact h2 { font-size: 2.2rem !important; }
+  main .contact .actions { display: flex !important; }
+  main .contact .actions .button { min-height: 0; padding: 0; border: 0; background: none !important; color: #000; text-decoration: none; }
+  main .contact .actions .button::after { content: ': ' attr(href); font-weight: 400; }
+  main .contact .actions .sr-only { display: none; }
+  main .contact .actions { flex-direction: column; align-items: center; }
+  .project-card, .client-work section, .skills article, .compact-list li { break-inside: avoid; }
+  h2, h3, h4, h5, .section-heading { break-after: avoid; }
+  main > .compact-area { break-before: page; }
 }
 </style>

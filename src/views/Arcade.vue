@@ -1,7 +1,7 @@
 <template>
   <main id="main-content">
     <section id="arcade" aria-labelledby="arcade-title">
-      <h2 id="arcade-title" class="section-title">Arcade // Jogos no Browser</h2>
+      <h2 id="arcade-title" class="section-title">Arcade // Jogos no Navegador</h2>
 
       <div class="hud-card arcade-intro">
         <p>

@@ -3,7 +3,7 @@
   "meta": {
     "canonical": "https://rebecanonato89.dev/resume.json",
     "version": "v1.1.0",
-    "lastModified": "2026-09-02T00:00:00Z"
+    "lastModified": "2027-01-01T00:00:00Z"
   },
   "basics": {
     "name": "Rebeca Nonato",
@@ -31,14 +31,19 @@
       "position": "Application Development Specialist (Senior Backend)",
       "startDate": "2025-05",
       "endDate": "2026-03",
-      "summary": "Promovida a Especialista em reconhecimento à atuação como referência técnica. Referência em ambiente de microsserviços com mais de 50 Lambdas usando Node.js, Kotlin e Java/Spring Boot, incluindo recuperação de sistema legado crítico em Kotlin e atuação em incidentes P1/P2."
+      "summary": "Promovida de Application Development Senior Analyst a Application Development Specialist em maio de 2025. Ambiente de microsserviços com mais de 50 Lambdas em Node.js, Kotlin e Java/Spring Boot, recuperação de um sistema legado em Kotlin e atendimento a incidentes P1/P2."
     },
     {
       "name": "Accenture",
       "position": "Application Development Senior Analyst (Backend)",
       "startDate": "2021-05",
       "endDate": "2025-05",
-      "summary": "Atuação em múltiplos projetos de consultoria com backend distribuído e serverless. Modernização de runtime Node.js, otimização de queries, análise de logs com CloudWatch, mensageria com SQS/Kafka, pipelines CI/CD e observabilidade com Datadog."
+      "summary": "Atuação em múltiplos projetos de consultoria com backend distribuído e serverless. Modernização de runtime Node.js, otimização de queries, análise de logs com CloudWatch, mensageria com SQS/Kafka, pipelines CI/CD e observabilidade com Datadog.",
+      "highlights": [
+        "Cliente X, hospital (fluxo de pagamento): Front e back de um fluxo de pagamento usado por vários portais, sem salvar dados de cartão. Líder técnica da entrega, em dupla com um dev mobile.",
+        "Cliente Y, montadora (aplicativos e sistema web): Back em Node.js/JavaScript que atendia dois aplicativos e um sistema web. Manutenção do front web e dos backs, com teste de ponta a ponta. Sistema em uso.",
+        "Cliente Z, empresa do agro (sustentação e modernização): Sustentação de quase 200 lambdas em JavaScript, com parte migrada para NestJS e transição para Java. Assumi um projeto herdado de outro time, apresentei 3 propostas de solução, reformulei a arquitetura e pus em produção. Corrigi timeouts no processamento em massa de planilhas e em consultas. Passei por três times, de 9, 2 e 3 pessoas. Revisava todos os códigos."
+      ]
     },
     {
       "name": "Vetta",
@@ -70,7 +75,7 @@
     }
   ],
   "education": [
-    { "institution": "FIAP", "area": "Arquitetura e Desenvolvimento Java", "studyType": "Especialização", "startDate": "2024-01", "endDate": "2026-12" },
+    { "institution": "FIAP", "area": "Arquitetura e Desenvolvimento Java", "studyType": "Especialização", "startDate": "2024-01", "endDate": "2026-04", "score": "Projeto final VigiSUS (hackathon entre os times da turma): 1º lugar, nota máxima em todos os critérios" },
     { "institution": "Universidade Federal de Lavras (UFLA)", "area": "Engenharia de Sistemas e Automação", "studyType": "Mestrado", "startDate": "2012-01", "endDate": "2014-12" },
     { "institution": "Anhanguera Educacional", "area": "Sistemas de Informação", "studyType": "Bacharelado", "startDate": "2008-01", "endDate": "2012-12" },
     { "institution": "Faculdade Educacional da Lapa", "area": "Matemática", "studyType": "Licenciatura", "startDate": "2017-01", "endDate": "2017-12" }
@@ -98,12 +103,35 @@
   ],
   "projects": [
     {
+      "name": "VigiSUS",
+      "description": "Plataforma de vigilância epidemiológica com dados públicos do SUS (DATASUS, IBGE e Open-Meteo). Projeto final da especialização da FIAP, em equipe: 1º lugar no hackathon entre os times da turma, com nota máxima.",
+      "keywords": ["Java 17", "Spring Boot", "PostgreSQL", "Python", "React", "Docker"],
+      "startDate": "2026-03",
+      "endDate": "2026-04",
+      "url": "https://github.com/fiap-tech-challenge-java/vigisus"
+    },
+    {
+      "name": "Feedback Platform",
+      "description": "Projeto acadêmico colaborativo, fase 4 do Tech Challenge da FIAP: plataforma serverless de feedbacks na AWS, com SQS, SNS, S3 e DLQ.",
+      "keywords": ["Java 21", "Spring Boot", "AWS Lambda", "SQS", "SNS", "S3"],
+      "startDate": "2026-01",
+      "endDate": "2026-02",
+      "url": "https://github.com/fiap-tech-challenge-java/feedback-platform-monorepo"
+    },
+    {
       "name": "ClinicFiapApp",
       "description": "Projeto acadêmico colaborativo de backend distribuído com Outbox Pattern, CQRS, Kafka, consumidores idempotentes e DLQ.",
       "keywords": ["Java", "Spring", "Kafka", "CQRS", "Outbox Pattern"],
       "startDate": "2025-08",
       "endDate": "2025-12",
       "url": "https://github.com/fiap-tech-challenge-java/clinicfiapp-monorepo"
+    },
+    {
+      "name": "Finance App",
+      "description": "Aplicativo desktop para Windows que registra entradas e saídas. Em uso, em produção local, na máquina de uma usuária da área financeira/contábil, na última versão.",
+      "keywords": ["Electron", "React", "TypeScript", "Prisma", "SQLite"],
+      "startDate": "2026-02",
+      "url": "https://github.com/rebecanonato89/finance-app"
     },
     {
       "name": "Food Fiapp",

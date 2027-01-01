@@ -56,7 +56,7 @@ export const experienceData = [
     company: 'Accenture',
     period: 'Mai 2025 - Mar 2026',
     evolution: 'Promoção',
-    description: 'Promovida a Especialista em reconhecimento à atuação como referência técnica. Referência em ambiente de microsserviços com mais de 50 Lambdas usando Node.js, Kotlin e Java/Spring Boot, incluindo recuperação de sistema legado crítico em Kotlin e atuação em incidentes P1/P2.'
+    description: 'Promovida de Application Development Senior Analyst a Application Development Specialist em maio de 2025. Ambiente de microsserviços com mais de 50 Lambdas em Node.js, Kotlin e Java/Spring Boot, recuperação de um sistema legado em Kotlin e atendimento a incidentes P1/P2.'
   },
   {
     role: 'Application Development Senior Analyst (Backend)',
@@ -96,7 +96,7 @@ export const educationData = [
   { role: 'AWS Educate Machine Learning Foundations', company: 'Amazon Web Services (AWS)', period: 'Jun 2025', description: 'Competências: AWS' },
   { role: 'AWS Certified Cloud Practitioner', company: 'Amazon Web Services (AWS)', period: '2024', description: 'Certificação' },
   { role: 'Introducing Generative AI with AWS', company: 'Udacity', period: 'Jun 2025', description: 'Competências: Large Language Models, AWS para IA Generativa' },
-  { role: 'Especialização em Arquitetura e Desenvolvimento Java', company: 'FIAP', period: 'Jan 2024 - Dez 2026' },
+  { role: 'Especialização em Arquitetura e Desenvolvimento Java', company: 'FIAP', period: 'Jan 2024 - Abr 2026 · Concluída', noteKey: 'fiapNote' },
   { role: 'ITIL® Foundation', company: 'Axelos', period: 'Certificação' },
   { role: 'Scrum Fundamentals', company: 'SCRUMstudy', period: '2017', description: 'Certificação' },
   { role: 'Bertelsmann Data Science Challenge', company: 'Udacity', period: 'Mar 2022', description: 'Competências: Análise estatística, Python' },
@@ -113,6 +113,27 @@ export const publicationsData = [
 ];
 
 export const projectsData = [
+  {
+    title: 'VigiSUS',
+    period: 'Mar 2026 - Abr 2026',
+    description: '<p>Plataforma de vigilância epidemiológica com dados públicos do SUS. 1º lugar no hackathon da FIAP.</p>',
+    stack: ['Java 17', 'Spring Boot', 'PostgreSQL', 'Python', 'React', 'Docker'],
+    link: 'https://github.com/fiap-tech-challenge-java/vigisus'
+  },
+  {
+    title: 'Feedback Platform',
+    period: 'Jan 2026 - Fev 2026',
+    description: '<p>Projeto acadêmico colaborativo: plataforma serverless de feedbacks na AWS.</p>',
+    stack: ['Java 21', 'Spring Boot', 'AWS Lambda', 'SQS', 'SNS', 'S3'],
+    link: 'https://github.com/fiap-tech-challenge-java/feedback-platform-monorepo'
+  },
+  {
+    title: 'Finance App',
+    period: 'Fev 2026 - Momento',
+    description: '<p>Aplicativo desktop para Windows que registra entradas e saídas. Em uso, em produção local.</p>',
+    stack: ['Electron', 'React', 'TypeScript', 'Prisma', 'SQLite'],
+    link: 'https://github.com/rebecanonato89/finance-app'
+  },
   {
     title: 'ClinicFiapApp - Microsserviços de Agendamento Hospitalar',
     period: 'Ago 2025 - Dez 2025',

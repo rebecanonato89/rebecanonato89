@@ -34,7 +34,7 @@
     </section>
 
     <section id="servicos-cases" aria-labelledby="servicos-cases-title">
-      <h2 id="servicos-cases-title" class="section-title">Cases Reais</h2>
+      <h2 id="servicos-cases-title" class="section-title">Casos Reais</h2>
       <div class="project-grid">
         <article v-for="caso in casesData" :key="caso.titulo" class="hud-card">
           <header class="card-header">
