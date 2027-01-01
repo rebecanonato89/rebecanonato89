@@ -25,12 +25,18 @@ Desenvolvimento backend com Kotlin e Spring Boot, atuando em features end-to-end
 ### Application Development Specialist (Senior Backend) — Accenture
 *Mai 2025 – Mar 2026 · Promoção*
 
-Promovida a Especialista em reconhecimento à atuação como referência técnica. Referência em ambiente de microsserviços com mais de 50 Lambdas usando Node.js, Kotlin e Java/Spring Boot, incluindo recuperação de sistema legado crítico em Kotlin e atuação em incidentes P1/P2.
+Promovida de Application Development Senior Analyst a Application Development Specialist em maio de 2025. Ambiente de microsserviços com mais de 50 Lambdas em Node.js, Kotlin e Java/Spring Boot, recuperação de um sistema legado em Kotlin e atendimento a incidentes P1/P2.
 
 ### Application Development Senior Analyst (Backend) — Accenture
 *Mai 2021 – Mai 2025*
 
 Atuação em múltiplos projetos de consultoria com backend distribuído e serverless. Modernização de runtime Node.js, otimização de queries, análise de logs com CloudWatch, mensageria com SQS/Kafka, pipelines CI/CD e observabilidade com Datadog.
+
+**Clientes na segunda passagem pela Accenture** (Node.js, JavaScript, NestJS, Java)
+
+- **Cliente X, hospital** (fluxo de pagamento): Front e back de um fluxo de pagamento usado por vários portais, sem salvar dados de cartão. Líder técnica da entrega, em dupla com um dev mobile.
+- **Cliente Y, montadora** (aplicativos e sistema web): Back em Node.js/JavaScript que atendia dois aplicativos e um sistema web. Manutenção do front web e dos backs, com teste de ponta a ponta. Sistema em uso.
+- **Cliente Z, empresa do agro** (sustentação e modernização): Sustentação de quase 200 lambdas em JavaScript, com parte migrada para NestJS e transição para Java. Assumi um projeto herdado de outro time, apresentei 3 propostas de solução, reformulei a arquitetura e pus em produção. Corrigi timeouts no processamento em massa de planilhas e em consultas. Passei por três times, de 9, 2 e 3 pessoas. Revisava todos os códigos.
 
 ### Engenheira de Software Full Stack — Vetta
 *Out 2020 – Mai 2021*
@@ -54,8 +60,17 @@ Lecionou disciplinas de algoritmos, linguagens de programação e bancos de dado
 
 ## Projetos selecionados
 
+**VigiSUS** (Mar 2026 – Abr 2026) — Plataforma de vigilância epidemiológica com dados públicos do SUS (DATASUS, IBGE e Open-Meteo). Projeto final da especialização da FIAP, em equipe: 1º lugar no hackathon entre os times da turma, com nota máxima.  
+Stack: Java 17, Spring Boot, PostgreSQL, Python, React, Docker. Repo: https://github.com/fiap-tech-challenge-java/vigisus
+
+**Feedback Platform** (Jan 2026 – Fev 2026) — Projeto acadêmico colaborativo, fase 4 do Tech Challenge da FIAP: plataforma serverless de feedbacks na AWS, com SQS, SNS, S3 e DLQ.  
+Stack: Java 21, Spring Boot, AWS Lambda, SQS, SNS, S3. Repo: https://github.com/fiap-tech-challenge-java/feedback-platform-monorepo
+
 **ClinicFiapApp** (Ago 2025 – Dez 2025) — Projeto acadêmico colaborativo de backend distribuído com Outbox Pattern, CQRS, Kafka, consumidores idempotentes e DLQ.  
 Stack: Java, Spring, Kafka, CQRS. Repo: https://github.com/fiap-tech-challenge-java/clinicfiapp-monorepo
+
+**Finance App** (Fev 2026 – atual) — Aplicativo desktop para Windows que registra entradas e saídas. Em uso, em produção local, na máquina de uma usuária da área financeira/contábil, na última versão.  
+Stack: Electron, React, TypeScript, Prisma, SQLite. Repo: https://github.com/rebecanonato89/finance-app
 
 **Food Fiapp** (Jul 2025 – Out 2025) — Projeto acadêmico Java 21/Spring Boot com Clean Architecture, ArchUnit, testes unitários e de integração e quality gate de cobertura no build via JaCoCo.  
 Stack: Java 21, Spring Boot, PostgreSQL, MinIO, Docker. Repo: https://github.com/fiap-tech-challenge-java/food-fiapp
@@ -88,7 +103,7 @@ Repo: https://github.com/rebecanonato89/concursotrack
 - AWS Educate Machine Learning Foundations — AWS (Jun 2025)
 - AWS Certified Cloud Practitioner — AWS (2024)
 - Introducing Generative AI with AWS — Udacity (Jun 2025)
-- Especialização em Arquitetura e Desenvolvimento Java — FIAP (Jan 2024 – Dez 2026)
+- Especialização em Arquitetura e Desenvolvimento Java — FIAP (Jan 2024 – Abr 2026, concluída). Projeto final: VigiSUS, em hackathon entre os times da turma. Meu time ficou em 1º lugar, com nota máxima em todos os critérios.
 - ITIL® Foundation — Axelos
 - Scrum Fundamentals — SCRUMstudy (2017)
 - Bertelsmann Data Science Challenge — Udacity (Mar 2022)

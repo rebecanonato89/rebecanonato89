@@ -7,6 +7,7 @@ import Game2048 from '../views/Game2048.vue';
 import Arcade from '../views/Arcade.vue';
 import Resources from '../views/Resources.vue';
 import Servicos from '../views/Servicos.vue';
+import Ciberseguranca from '../views/Ciberseguranca.vue';
 
 export const routes = [
   { path: '/', name: 'home', component: Home },
@@ -18,6 +19,7 @@ export const routes = [
   { path: '/2048', name: 'game-2048', component: Game2048 },
   { path: '/recursos', name: 'resources', component: Resources },
   { path: '/servicos', name: 'servicos', component: Servicos },
+  { path: '/ciberseguranca', name: 'ciberseguranca', component: Ciberseguranca },
 
   // O currículo virou um único documento na Home (seções em vez de "arquivos"
   // separados) — rotas antigas de links já compartilhados redirecionam para
