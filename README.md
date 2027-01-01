@@ -139,7 +139,7 @@ Mais de 10 anos construindo, modernizando e sustentando sistemas.
       <sub>LEARNING</sub>
       <h2>Formação & certificações</h2>
       <ul>
-        <li>Especialização em Arquitetura e Desenvolvimento Java — FIAP</li>
+        <li>Especialização em Arquitetura e Desenvolvimento Java — FIAP (concluída, jan/2024–abr/2026)</li>
         <li>Mestrado em Engenharia de Sistemas e Automação — UFLA</li>
         <li>AWS Certified Cloud Practitioner</li>
         <li>AWS Educate Machine Learning Foundations</li>
